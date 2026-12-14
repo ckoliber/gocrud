@@ -1,6 +1,6 @@
 module github.com/ckoliber/gocrud/examples
 
-go 1.27.4
+go 1.27.5
 
 replace github.com/ckoliber/gocrud => ../
 
